@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archive &amp; Analysis — Collected Dossiers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/dossier.css">
+<style>
+  .home-hero{ min-height:48vh; }
+  .home-hero .hero-content{ padding:8vh 8vw 7vh; }
+  .article-grid{ display:flex; flex-direction:column; gap:22px; margin-top:16px; }
+  .article-card{
+    display:block; text-decoration:none; color:inherit;
+    background:var(--paper2); border:1px solid var(--paper-edge);
+    border-left:5px solid var(--rust);
+    padding:22px 26px; box-shadow:var(--shadow-sm);
+    transition:transform .16s ease, box-shadow .16s ease, border-left-color .16s ease;
+  }
+  .article-card:hover{
+    transform:translateY(-2px);
+    box-shadow:var(--shadow);
+    border-left-color:var(--navy);
+  }
+  .article-meta{
+    font-family:var(--type); font-size:11px; letter-spacing:.12em;
+    color:var(--rust-dark); margin:0 0 8px; text-transform:uppercase;
+  }
+  .article-title{
+    font-family:var(--display); font-weight:700; font-size:1.35rem;
+    color:var(--navy); margin:0 0 8px; line-height:1.25;
+  }
+  .article-desc{
+    font-size:16px; line-height:1.65; color:var(--ink-soft); margin:0 0 10px;
+  }
+  .article-cta{
+    font-family:var(--type); font-size:12px; color:var(--rust-dark);
+  }
+</style>
+</head>
+<body>
+<div class="hero home-hero">
+  <div class="hero-wash"></div>
+  <div class="hero-vignette"></div>
+  <div class="hero-halftone"></div>
+  <div class="hero-fade"></div>
+  <svg class="torn-edge" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#ede3cb" d="M0,34 L40,20 L80,42 L120,18 L160,40 L200,22 L240,44 L280,17 L320,40 L360,24 L400,46 L440,20 L480,38 L520,16 L560,42 L600,24 L640,44 L680,18 L720,40 L760,22 L800,38 L840,15 L880,42 L920,26 L960,40 L1000,20 L1040,38 L1080,24 L1120,40 L1160,20 L1200,32 L1200,64 L0,64 Z"/>
+  </svg>
+  <div class="hero-content">
+    <div class="hero-kicker">COLLECTED BRIEFINGS · PRIMARY SOURCES &amp; HISTORICAL ANALYSIS</div>
+    <h1 class="hero-title">Archive &amp; Analysis</h1>
+    <p class="hero-subtitle">A collection of primary-source dossiers, diplomatic timelines, and working notes.</p>
+  </div>
+</div>
+
+<main class="shell">
+  <section class="dossier-section" style="margin-top:12px;">
+    <h2 class="section-header"><span class="sec-num">§</span> Published Dossiers</h2>
+    <div class="article-grid">
+      <a class="article-card" href="articles/falklands/">
+        <div class="article-meta">DOSSIER · SOVEREIGNTY &amp; INTERNATIONAL LAW · ~30 MIN READ</div>
+        <h3 class="article-title">Sovereignty, Evidence, and International Law: A Briefing Document on the Falklands Question</h3>
+        <p class="article-desc">A twelve-part investigation tracing the 1520–1833 chain of title, declassified British Foreign Office memoranda, the 1982 war in context, and the United Nations framework.</p>
+        <span class="article-cta">Read dossier →</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="dossier-footer">
+    <p class="footer-note">Each briefing in this collection is compiled from primary archives, treaties, parliamentary records, and multilateral resolutions.</p>
+    <div class="footer-mark">STATIC ARCHIVE · GITHUB PAGES</div>
+  </div>
+</main>
+</body>
+</html>
